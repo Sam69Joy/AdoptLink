@@ -1,0 +1,14 @@
+Alice
+alice@example.com
+mypassword
+
+Robin
+robin@example.com
+mypassword(r)
+
+"name": "John Doe",
+  "email": "john@example.com",
+  "password": "secret123"
+
+
+
